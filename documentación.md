@@ -151,6 +151,10 @@ También encontramos imágenes mostrando almacenes clandestinos de droga, situad
 
 ## 3. Metadatos de las fotografías: ¿existen?, ¿qué información permiten obtener?
 
+Todas las imágenes eliminadas relacionadas con contenido de estupefacientes pertenecen al usuario `john` (identificado por su RID).
+
+![img](img/metadatos_imagenes.png)
+
 ## 4. Localiza y analiza los siguientes hallazgos. Relaciónalos, cuando sea posible, con la cuenta de usuario a la que pertenecen:
 
 4. Hojas de cálculo:
