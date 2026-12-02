@@ -102,6 +102,27 @@ Es decir, el último apagado del sistema se produjo el **19 de junio de 2013 a l
 ![](img/fecha_hora_ultima.png)
 ---
 
+# 3. Determina qué usuarios están definidos en el sistema, sin contar las cuentas predeterminadas.
+## john
+- Logon:      28/03/2013 3:10:49  --> Antes de la instalación del sistema operativo
+- Contraseña: 18/04/2013 15:18:44
+
+## Ian
+- Logon:      25/04/2013 2:06:52
+- Contraseña: 18/04/2013 15:18:44
+
+## jessy
+- Logon:      23/04/2013 56:18:56
+- Contraseña: 18/04/2013 15:18:44
+
+>La fecha del último inicio de sesión del usuario `john` es anterior a su último cambio de contraseña. Además, el último inicio de sesión del usuario `john` es previo a la supuesta instalación del sistema operativo.
+
+# Línea de tiempo
+
+![linea de tiempo](img/linea_tiempo.png)
+
+---
+
 # 4. Localiza y analiza los siguientes hallazgos:
 ---
 ## 1. Archivos eliminados y su recuperación, cuando sea posible:
