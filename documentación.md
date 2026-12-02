@@ -52,6 +52,7 @@ También encontramos imágenes mostrando almacenes clandestinos de droga, situad
 		- Ruta completa de localización del archivo: /img_AFI_W.E01/Documents and Settings/John/My Documents/contrasenyas.xls
     
 		- Contenido del fichero: 
+		
 		  ![[Pasted image 20261202091406.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202091406.png)
       
 		- Marcas de tiempo MAC: 
@@ -75,7 +76,8 @@ También encontramos imágenes mostrando almacenes clandestinos de droga, situad
 	2. Dc1.xls:
 		- Ruta completa de localización del archivo: /img_AFI_W.E01/RECYCLER/S-1-5-21-1343024091-152049171-725345543-1004/Dc1.xls
     
-		- Contenido del fichero:![[Pasted image 20261202093725.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202093725.png)
+		- Contenido del fichero:
+	  ![[Pasted image 20261202093725.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202093725.png)
       ![[Pasted image 20261202093745.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202093745.png)
       ![[Pasted image 20261202093801.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202093801.png)
       ![[Pasted image 20261202093821.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202093821.png)
@@ -105,6 +107,7 @@ También encontramos imágenes mostrando almacenes clandestinos de droga, situad
     - Ruta completa de localización del archivo: /img_AFI_W.E01/Program Files/Windows Media Player/npdrmv2.zip
     
 		- Contenido del fichero:
+		
 		  ![[Pasted image 20261202102432.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202102432.png)
       
 		- Marcas de tiempo MAC:
@@ -129,6 +132,7 @@ También encontramos imágenes mostrando almacenes clandestinos de droga, situad
     - Ruta completa de localización del archivo: /img_AFI_W.E01/Program Files/Windows Media Player/npds.zip
     
 		- Contenido del fichero:
+		
 		  ![[Pasted image 20261202103045.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202093745.png)
       
 		- Marcas de tiempo MAC:
@@ -158,7 +162,9 @@ También encontramos imágenes mostrando almacenes clandestinos de droga, situad
 	1. pedofilia.zip:
 		- Ruta completa de localización del archivo: /img_AFI_W.E01/Documents and Settings/Ian/My Documents/My pictures/pedofilia.zip
     
-		- Contenido del fichero:![[Pasted image 20261202104928.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202104928.png)
+		- Contenido del fichero:
+		
+		![[Pasted image 20261202104928.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202104928.png)
     
 		- Marcas de tiempo MAC:
     
@@ -190,7 +196,9 @@ Tras intentar acceder a los archivos, nos encontramos con que sí podemos extrae
 1. pedofilia.zip:
 	  - Ruta completa de localización del archivo: /img_AFI_W.E01/Documents and Settings/Ian/My Documents/My pictures/pedofilia.zip
     
-		- Contenido del fichero:![[Pasted image 20261202104928.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202104928.png)
+		- Contenido del fichero:
+		
+		![[Pasted image 20261202104928.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202104928.png)
     
 		- Marcas de tiempo MAC:
     
