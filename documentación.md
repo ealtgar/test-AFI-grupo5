@@ -150,7 +150,7 @@ También encontramos imágenes mostrando almacenes clandestinos de droga, situad
 Se han encontrado un total de 24 imágenes, de las cuales 20 fueron halladas tras recuperarlas como se ha mencionado en el apartado anterior. Además se han encontrado 4 imágenes dentro de la ubicación ``/img_AFI_W.E01/Documents and Settings/John/My Documents/mataro store``
 ![](img/documento_john.png)
 
-las imágenes muestran la posible localización de un almacén de compra-venta de droga:
+las imágenes muestran la posible localización de un almacén de compra-venta de droga: \
 ![](img/img.png)
 
 También, se ha encontrado un archivo .pdf llamado "coca", donde se puede leer varia información sobre la misma.
