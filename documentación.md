@@ -1,10 +1,13 @@
 # Comprobación de hashes (MD5)
 
 Hashes que nos han dado:
+
 ![[Pasted image 20261202084244.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202084244.png)
 
 Hashes comprobados:
+
 ![[Pasted image 20261202084632.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202084632.png)
+
 ![[Pasted image 20261202084717.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202084717.png)
 
 Tras comprobar los hashes, podemos observar que dan lo mismo tanto en la evidencia de la adquisición como en nuestro ordenador, viendo así que esta correcto.
