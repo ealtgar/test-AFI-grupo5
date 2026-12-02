@@ -131,10 +131,9 @@ Es decir, el último apagado del sistema se produjo el **19 de junio de 2013 a l
 ---
 
 # 4. Localiza y analiza los siguientes hallazgos:
----
 ## 1. Archivos eliminados y su recuperación, cuando sea posible:
 
-Se han encontrado en el dispositivo 506 archivos eliminados, dentro de estos podemos encontrar imágenes eliminadas sobre drogas. Esta es una imagen general:
+Se han encontrado en el dispositivo 506 archivos eliminados, dentro de estos hemos hallado 20 imágenes eliminadas con contenido relacionado a las drogas. La ubicación de estos archivos es ``/img_AFI_W.E01/$OrphanFiles/mercancia.jpg``. Esta es una imagen general:
 ![](img/vista_general.png)
 
 Dentro de ellas, podemos encontrar indicios de aprendizaje en creación de drogas a través de las siguientes imagenes:
@@ -148,6 +147,14 @@ También encontramos imágenes mostrando almacenes clandestinos de droga, situad
 ![](img/almacen_t.png)
 
 ## 2. Documentos y fotografías relacionados con las presuntas conductas delictivas.
+Se han encontrado un total de 24 imágenes, de las cuales 20 fueron halladas tras recuperarlas como se ha mencionado en el apartado anterior. Además se han encontrado 4 imágenes dentro de la ubicación ``/img_AFI_W.E01/Documents and Settings/John/My Documents/mataro store``
+![](img/documento_john.png)
+
+las imágenes muestran la posible localización de un almacén de compra-venta de droga:
+![](img/img.png)
+
+También, se ha encontrado un archivo .pdf llamado "coca", donde se puede leer varia información sobre la misma.
+![](img/doc_1.png)
 
 ## 3. Metadatos de las fotografías: ¿existen?, ¿qué información permiten obtener?
 
@@ -155,11 +162,9 @@ Todas las imágenes eliminadas relacionadas con contenido de estupefacientes per
 
 ![img](img/metadatos_imagenes.png)
 
-## 4. Localiza y analiza los siguientes hallazgos. Relaciónalos, cuando sea posible, con la cuenta de usuario a la que pertenecen:
-
-4. Hojas de cálculo:
-	1. contrasenyas.xls: 
-		- Ruta completa de localización del archivo: /img_AFI_W.E01/Documents and Settings/John/My Documents/contrasenyas.xls
+## 4. Hojas de cálculo:
+1. contrasenyas.xls: 
+	- Ruta completa de localización del archivo: /img_AFI_W.E01/Documents and Settings/John/My Documents/contrasenyas.xls
     
 		- Contenido del fichero: 
 		
@@ -212,8 +217,8 @@ Todas las imágenes eliminadas relacionadas con contenido de estupefacientes per
       
 		  SHA-256 --> 48BEAA0F327B48198204B938001A8C4F3C5DD952F3A9B170BB064E2BC41FF6ED
       
-5. Ficheros comprimidos:
-	1. npdrmv2.zip:
+## 5. Ficheros comprimidos:
+1. npdrmv2.zip:
     - Ruta completa de localización del archivo: /img_AFI_W.E01/Program Files/Windows Media Player/npdrmv2.zip
     
 		- Contenido del fichero:
@@ -267,12 +272,11 @@ Todas las imágenes eliminadas relacionadas con contenido de estupefacientes per
 		- Son ficheros encontrados dentro del ordenador sin relevancia, ya que corresponden a archivos del sistema y no a contenido de los usuarios.
 		  ![[Pasted image 20261202104643.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202104643.png)
 		  
-6. Ficheros protegidos con contraseña:
-
-	1. pedofilia.zip:
+## 6. Ficheros protegidos con contraseña:
+1. pedofilia.zip:
 		- Ruta completa de localización del archivo: /img_AFI_W.E01/Documents and Settings/Ian/My Documents/My pictures/pedofilia.zip
     
-		- Contenido del fichero:
+	- Contenido del fichero:
 		
 		![[Pasted image 20261202104928.png]](https://github.com/ealtgar/test-AFI-grupo5/blob/main/img/Pasted%20image%2020261202104928.png)
     
@@ -297,7 +301,53 @@ Todas las imágenes eliminadas relacionadas con contenido de estupefacientes per
 		>[!important] Nota: el fichero está encriptado con contraseña dentro de Autopsy, al descargarlo deja acceder a su contenido sin necesidad de contraseña, pudiendo así ver su contenido. 
 		>Lo que sí queda encriptado con la contraseña son las imágenes, quedando inaccesibles para las personas que no tengan la contraseña.
 
-## 5. ¿Has localizado hallazgos relacionados con otro posible tipo de conducta delictiva? Si es así, descríbelos, documenta su localización e indica qué actuaciones plantearías en el supuesto del caso. Puedes usar como guía los apartados de la pregunta 4.
+## 7. Actividad de navegación por Internet: historial, direcciones favoritas, búsquedas y otros rastros disponibles:
+### Cookies:
+Dentro de las cookies hallamos algunas paginas importantes para el caso.
+![](img/cookies_john.png)
+En esta imagen se puede observar la url de la pagina asociada a las cookies siendo esta "mataro-parc.com", pagina asociada al presunto almacén de compra-venta de drogas.
+
+![](img/cookies_john2.png)
+En esta otra imagen observamos, la pagina web "narcoticweb", donde el usuario ha podido informarse sobre temas de narcóticos. 
+
+### Marcadores:
+Conforme al apartado de los marcadores registrados en el usuario "john" destacan los siguientes:
+
+![](img/fav_john_.png)
+Podemos ver búsqueda de licencias para el presunto uso de drogas o compra-venta de las mismas.
+
+![](img/fav_john_1.png)
+National drugs observatory se denomina a la documentación sobre el uso y abuso de drogas entre otros.
+
+![](img/fav_john_2.png)
+
+### Historial:
+Dentro del historial de búsquedas encontramos hallazgos sobre las paginas visitadas por el usuario john.
+
+Como ya vimos en las cookies del navegador, coincide con el uso de las mismas webs dentro del historial:
+![](img/history_john_1.png)
+ 
+![](img/history_john_2.png)
+
+Además, hallamos en el usuario Ian busquedas sobre otra posible conducta delictiva, que luego hablaremos en profundidad.
+![](img/history_ian.png)
+
+### Busquedas:
+Dentro de las búsquedas realizadas por el usuario john, encontramos reticentemente búsquedas sobre los almacenes de compra-venta de droga y sobre información de las mismas.
+![](img/prueba_droga_search.png)
+
+Ejemplo más a fondo:
+![](img/search_john.png)
+
+Continuando con los hallazgos sobre la posible conducta delictiva del usuario ian, hemos encontrado lo siguiente:
+En la siguiente imagen, vemos a grandes rasgos parte del historial de búsquedas realizado por ian.
+![](img/prueba_pedo_search.png)
+Las mismas no aparecen en el historial, por lo que podría significar que fueron eliminados pero aun se conserva su historial de búsqueda. 
+
+Ejemplo más a fondo:
+![](img/search_ian.png)
+
+# 5. ¿Has localizado hallazgos relacionados con otro posible tipo de conducta delictiva? Si es así, descríbelos, documenta su localización e indica qué actuaciones plantearías en el supuesto del caso. Puedes usar como guía los apartados de la pregunta 4.
 
 Tras una exhaustiva investigación dentro de la imagen proporcionada, hemos descubierto que hay otro hallazgo dentro del perfil de Ian llamado pedofilia.zip.
 
