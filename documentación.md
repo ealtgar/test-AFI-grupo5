@@ -65,6 +65,7 @@ Es decir, el sistema está registrado a nombre del usuario **John** y de la orga
 El valor que aparece en **ProductId** es:
 
 - **ProductId:** 76487-341-1072684-22504
+
 ![](img/id.png)
 
 ## 5. **Service Pack instalado**
