@@ -14,7 +14,7 @@ Tras comprobar los hashes, podemos observar que dan lo mismo tanto en la evidenc
 
 # Análisis forense del sistema
 
-### 1. Describe el entorno de trabajo que has elegido para realizar la actividad.
+## 1. Describe el entorno de trabajo que has elegido para realizar la actividad.
 
 El entorno donde se ha realizado el trabajo es la máquina virtual de Windows 11 Home Free dentro de Oracle VirtualBox V.7.2.20.
 
@@ -25,7 +25,84 @@ Herramientas que hemos usado:
 - DCode V5.7
 - Registry Explorer V.2026.10.2
 
+# 3.Describe el sistema operativo instalado y documenta, como mínimo:
+## 1. Tamaño de la partición que vas a analizar.
+La evidencia que he analizado es la imagen forense **AFI_W.E01**, que contiene una única partición con sistema de ficheros **NTFS** (la que FTK Imager muestra como _NONAME NTFS_).
+
+Según las propiedades del sistema de ficheros que ofrece FTK Imager, la partición tiene un tamaño de clúster de **4.096 bytes** y un total de **640.583 clústeres**. Con estos datos, el tamaño se calcula así:
+
+640.583 clústeres × 4.096 bytes = **2.623.827.968 bytes**, lo que equivale a unos **2,44 GiB** (aproximadamente 2,62 GB).
+
+De ese total, **282.524 clústeres** figuran como libres (unos 1,08 GiB), por lo que el espacio ocupado ronda los 1,36 GiB.
+
+![](img/tamaño.png)
+
+
+## 2. Sistema operativo y versión.
+Para saber qué sistema operativo hay instalado, exporté la colmena `SOFTWARE` desde FTK Imager y la abrí con un visor de registro. Después fui a la clave `SOFTWARE\Microsoft\Windows NT\CurrentVersion`, que es donde Windows guarda los datos de su propia instalación.
+
+Los valores que aparecen son estos:
+
+- **ProductName:** Microsoft Windows XP
+- **CurrentVersion:** 5.1
+- **CurrentBuildNumber:** 2600
+
+Con esto queda claro que el sistema operativo de la evidencia es **Microsoft Windows XP**, versión 5.1, compilación 2600.
+![](img/sistema_operativo.png)
+
+
+## 3. Nombre del usuario y organización registrados
+Los valores que aparecen son:
+
+- **RegisteredOwner:** John
+- **RegisteredOrganization:** home
+
+Es decir, el sistema está registrado a nombre del usuario **John** y de la organización **home**. Hay que tener en cuenta que son datos que se escriben a mano durante la instalación, así que no prueban por sí solos quién usaba realmente el equipo.
+
+![](img/nombre_usuario.png)
+
+## 4. **Product ID asociado al sistema**
+El valor que aparece en **ProductId** es:
+
+- **ProductId:** 76487-341-1072684-22504
+![](img/id.png)
+
+## 5. **Service Pack instalado**
+
+El valor que aparece en **CSDVersion** es:
+
+- **CSDVersion:** Service Pack 3
+
+Esto significa que el equipo tiene instalado el **Service Pack 3 de Windows XP**, que es el último que Microsoft publicó para este sistema. Además, el valor **BuildLab** (`2600.xpsp.080413-2111`) encaja con esa versión, ya que corresponde a una compilación de XP con SP3.
+
+![](img/service_pack.png)
+
+
+## 6. Fecha y hora de instalación del sistema operativo
+**Fecha y hora de instalación del sistema operativo**
+
+El valor que aparece en **InstallDate** es:
+
+- **InstallDate:** `0x51700e6e` (1.366.298.222 en decimal)
+
+Es un valor de tipo REG_DWORD que guarda la fecha en formato Unix, al convertirlo, la instalación del sistema operativo se hizo el **18 de abril de 2013 a las 15:17:02 (UTC)**.
+
+Como observación, la clave `CurrentVersion` tiene como fecha de modificación el 28/03/2013, que es anterior a la fecha de instalación obtenida. 
+
+![](img/fecha_hora.png)
+
+## 7. Fecha y hora del último apagado (_shutdown_).
+
+- **Windows Filetime (UTC):** 2013-06-19 02:11:46
+- **Windows Filetime (hora de España):** 2013-06-19 04:11:46 +02:00
+
+Es decir, el último apagado del sistema se produjo el **19 de junio de 2013 a las 02:11:46 (UTC)**, que son las **04:11:46 en hora de verano de España (CEST)**.
+
+![](img/fecha_hora_ultima.png)
+---
+
 # 4. Localiza y analiza los siguientes hallazgos:
+---
 ## 1. Archivos eliminados y su recuperación, cuando sea posible:
 
 Se han encontrado en el dispositivo 506 archivos eliminados, dentro de estos podemos encontrar imágenes eliminadas sobre drogas. Esta es una imagen general:
