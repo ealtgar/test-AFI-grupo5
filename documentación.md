@@ -121,6 +121,7 @@ Es decir, el último apagado del sistema se produjo el **19 de junio de 2013 a l
 
 ![img](img/jessy_user.png)
 
+>[!warning]
 >La fecha del último inicio de sesión del usuario `john` es anterior a su último cambio de contraseña. Además, el último inicio de sesión del usuario `john` es previo a la supuesta instalación del sistema operativo.
 
 # Línea de tiempo
