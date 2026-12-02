@@ -119,7 +119,7 @@ Es decir, el último apagado del sistema se produjo el **19 de junio de 2013 a l
 
 # Línea de tiempo
 
-![linea de tiempo](img/linea_tiempo.png)
+![linea de tiempo](img/linea_tiempo.jpg)
 
 ---
 
