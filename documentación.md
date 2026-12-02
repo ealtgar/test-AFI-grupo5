@@ -304,19 +304,19 @@ Todas las imágenes eliminadas relacionadas con contenido de estupefacientes per
 ## 7. Actividad de navegación por Internet: historial, direcciones favoritas, búsquedas y otros rastros disponibles:
 ### Cookies:
 Dentro de las cookies hallamos algunas paginas importantes para el caso.
-![](img/cookies_john.png)
+![](img/cookies_john.png) \
 En esta imagen se puede observar la url de la pagina asociada a las cookies siendo esta "mataro-parc.com", pagina asociada al presunto almacén de compra-venta de drogas.
 
-![](img/cookies_john2.png)
+![](img/cookies_john2.png) \
 En esta otra imagen observamos, la pagina web "narcoticweb", donde el usuario ha podido informarse sobre temas de narcóticos. 
 
 ### Marcadores:
 Conforme al apartado de los marcadores registrados en el usuario "john" destacan los siguientes:
 
-![](img/fav_john_.png)
+![](img/fav_john_.png) \
 Podemos ver búsqueda de licencias para el presunto uso de drogas o compra-venta de las mismas.
 
-![](img/fav_john_1.png)
+![](img/fav_john_1.png) \
 National drugs observatory se denomina a la documentación sobre el uso y abuso de drogas entre otros.
 
 ![](img/fav_john_2.png)
@@ -329,22 +329,22 @@ Como ya vimos en las cookies del navegador, coincide con el uso de las mismas we
  
 ![](img/history_john_2.png)
 
-Además, hallamos en el usuario Ian busquedas sobre otra posible conducta delictiva, que luego hablaremos en profundidad.
+Además, hallamos en el usuario Ian busquedas sobre otra posible conducta delictiva, que luego hablaremos en profundidad. \
 ![](img/history_ian.png)
 
 ### Busquedas:
-Dentro de las búsquedas realizadas por el usuario john, encontramos reticentemente búsquedas sobre los almacenes de compra-venta de droga y sobre información de las mismas.
-![](img/prueba_droga_search.png)
+Dentro de las búsquedas realizadas por el usuario john, encontramos reticentemente búsquedas sobre los almacenes de compra-venta de droga y sobre información de las mismas. \
+![](img/prueba_droga_search.png) 
 
-Ejemplo más a fondo:
+Ejemplo más a fondo: \
 ![](img/search_john.png)
 
-Continuando con los hallazgos sobre la posible conducta delictiva del usuario ian, hemos encontrado lo siguiente:
-En la siguiente imagen, vemos a grandes rasgos parte del historial de búsquedas realizado por ian.
-![](img/prueba_pedo_search.png)
+Continuando con los hallazgos sobre la posible conducta delictiva del usuario ian, hemos encontrado lo siguiente: 
+En la siguiente imagen, vemos a grandes rasgos parte del historial de búsquedas realizado por ian. 
+![](img/prueba_pedo_search.png) \
 Las mismas no aparecen en el historial, por lo que podría significar que fueron eliminados pero aun se conserva su historial de búsqueda. 
 
-Ejemplo más a fondo:
+Ejemplo más a fondo: \
 ![](img/search_ian.png)
 
 # 5. ¿Has localizado hallazgos relacionados con otro posible tipo de conducta delictiva? Si es así, descríbelos, documenta su localización e indica qué actuaciones plantearías en el supuesto del caso. Puedes usar como guía los apartados de la pregunta 4.
