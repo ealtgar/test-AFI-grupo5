@@ -32,10 +32,12 @@ Se han encontrado en el dispositivo 506 archivos eliminados, dentro de estos pod
 ![](img/vista_general.png)
 
 Dentro de ellas, podemos encontrar indicios de aprendizaje en creación de drogas a través de las siguientes imagenes:
+
 ![](img/hoja_deriv.png)
 ![](img/creacion_c.png)
 
 También encontramos imágenes mostrando almacenes clandestinos de droga, situados en diferentes lugares, uno llamado terrassa y otro mataro.
+
 ![](img/almacén.png)
 ![](img/almacen_t.png)
 
